@@ -53,7 +53,7 @@ Custom Recipes:
 - Royal Chalice : 
 
 
-![](https://www.spigotmc.org/attachments/craft-calice-royal-png.520873/)
+![](https://i.postimg.cc/8zxH94YG/craft-Calice-royal.png)
 
 - Estus Stick :
  
