@@ -52,10 +52,12 @@ Custom Recipes:
 
 - Royal Chalice : 
 
+
 ![](https://www.spigotmc.org/attachments/craft-calice-royal-png.520873/)
 
 - Estus Stick :
  
+
 ![](https://www.spigotmc.org/attachments/craft-stick-estus-png.520874/)
 
 - Needed plugins for the Skript version : 
