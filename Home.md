@@ -1,7 +1,8 @@
 Welcome to the BonFire wiki!
 
 Here is a list of all permissions :
-- coeur.campfire = to use this plugin
+- coeur.campfire = to use this plugin for FR version
+- heart.campfire = to use this plugin for EN version
 - admin.BonFire = to use admin commands
 
 Here is a list of all commands : 
@@ -9,9 +10,13 @@ Here is a list of all commands :
 
 `/campfire` = Informations about the plugin
 
-`/coeur` = Increase your maximum health by 1
+`/coeur` = Increase your maximum health by 1 for FR version
 
-`/resetcoeur <player=%player%>` = reset to 3 the maximum health of a player
+`/heart` = Increase your maximum health by 1 for EN version 
+
+`/resetcoeur <player=%player%>` = reset to 3 the maximum health of a player for FR version
+
+`/resetheart <player=%player%>` = reset to 3 the maximum health of a player for EN version
 
 `/resetBonFire` = reset the number of placed campfire
 
@@ -19,11 +24,15 @@ Here is a list of all commands :
 
 `/resetEstus` = Turn your Estus Flask to the default status
 
-`/tutoEmeraude` = Explain to the player how to have Estus Emerald
+`/tutoEmeraude` = Explain to the player how to have Estus Emerald for FR version
+
+`/tutoEmerald` = Explain to the player how to have Estus Emerald for EN version
 
 `/removeEstus` = remove all Estus Flask in the player's inventory
 
-`/calice`= Teleportation to an another player who is holding a Royale Chalice
+`/calice`= Teleportation to an another player holding a Royale Chalice for FR version
+
+`/chalice`= Teleportation to an another player holding a Royale Chalice for EN version
 
 `/home` = Teleport yourself to your home
 
@@ -57,4 +66,4 @@ Custom Recipes:
  - [Skent](https://forums.skunity.com/resources/skent.817/)
 
 Translated files will be posted here : 
-
+EN version : 
