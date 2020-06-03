@@ -66,4 +66,5 @@ Custom Recipes:
  - [Skent](https://forums.skunity.com/resources/skent.817/)
 
 Translated files will be posted here : 
-EN version : 
+EN version by Paul_MouleFrite : [here](https://github.com/Mhorker/BonFire/blob/master/Skript/BonFireEN.sk)
+FR version (Original file) : [here](https://github.com/Mhorker/BonFire/blob/master/Skript/BonFireFR.sk)
